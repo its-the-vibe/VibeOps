@@ -1,6 +1,6 @@
 module github.com/its-the-vibe/VibeOps
 
-go 1.27.4
+go 1.27.5
 
 require (
 	cloud.google.com/go/secretmanager v1.25.0
